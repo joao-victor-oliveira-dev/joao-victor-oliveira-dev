@@ -1,94 +1,117 @@
-<h1 align="center">👋 Olá, eu sou João Victor</h1>
-<p align="center">
-  💻 Desenvolvedor Backend | Python & Django <br>
-  🚀 Apaixonado por tecnologia e resolução de problemas
-</p>
+# 👩🏻‍💻 João Oliveira
 
-⸻
+**`Desenvolvedor FullStack`**
 
-🚀 Sobre mim
+Me chamo João Victor Ferreira Oliveira, tenho 19 anos e sou natural da Bahia. Concluí o ensino médio no SESI, com o curso técnico em informática para internet. Atualmente, estou cursando Engenharia de Software na UNIFAN. Sou entusiasta por tecnologia e compartilho minha paixão na construção de sistema web funcionais.
 
-* 🎓 Tenho 18 anos
-* 💻 Desenvolvedor focado em backend com Python e Django
-* 📚 Sempre buscando aprender mais sobre tecnologia e boas práticas
-* 🧠 Interesse em lógica, sistemas inteligentes e arquitetura de software
-* 📍 Brasil
+---
 
-⸻
+### 🤖 Linguagens e Tecnologias
 
-🛠️ Tecnologias e Ferramentas
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Django" 
+    title="Django"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" 
+/>
+<img 
+    align="left" 
+    alt="Django Rest Framework" 
+    title="Django Rest Framework"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-plain-wordmark.svg"
+/>
+<img 
+    align="left" 
+    alt="C" 
+    title="C"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="PostgreSQL" 
+    title="PostgreSQL"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+/>
+<img 
+    align="left" 
+    alt="Firebase" 
+    title="Firebase"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg"
+/>
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Docker" 
+    title="Docker"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" 
+/>
+<img 
+    align="left" 
+    alt="Filezilla" 
+    title="Filezilla"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original.svg"
+/>
 
-💻 Backend
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-</p>
-
-🌐 Frontend
-
-<p>
-  <img src="https://img.shields.io/badge/HTML-HTML5-orange?style=for-the-badge&logo=html5"/>
-  <img src="https://img.shields.io/badge/CSS-CSS3-blue?style=for-the-badge&logo=css3"/>
-  <img src="https://img.shields.io/badge/JavaScript-JS-yellow?style=for-the-badge&logo=javascript"/>
-</p>
-
-🗄️ Banco de Dados
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-⚙️ Ferramentas
-
-<p>
-  <img src="https://img.shields.io/badge/Git-VersionControl-orange?style=for-the-badge&logo=git"/>
-  <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github"/>
-</p>
-
-⸻
-
-📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SEU_USERNAME&show_icons=true&theme=tokyonight"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USERNAME&layout=compact&theme=tokyonight"/>
-</p>
-
-⸻
-
-🧠 Atualmente estudando
-
-* 🧩 Arquitetura de Software
-* 🤖 Lógica Fuzzy e Sistemas Inteligentes
-* ⚡ Boas práticas com Django
-
-⸻
-
-📌 Projetos em destaque
-
-* 🔹 Sistemas web com Django
-* 🔹 Integração backend + frontend
-* 🔹 Aplicações com foco em regras de negócio
-
-⸻
-
-📫 Contato
-
-<p>
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-</p>
-
-⸻
-
-⚡ Curiosidade
-
-Sempre buscando evoluir como desenvolvedor e construir soluções que realmente façam diferença 🚀
-
-⸻
-
-<p align="center">
-  ⭐ Se curtir meus projetos, não esquece de deixar uma estrela!
-</p>
+<br/>
+<br/>
